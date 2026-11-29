@@ -1,0 +1,10 @@
+# Data (never committed)
+data/
+*.h5ad
+
+# Python
+.venv/
+__pycache__/
+
+# Jupyter
+.ipynb_checkpoints/
