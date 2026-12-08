@@ -45,7 +45,7 @@ Excitatory neurons accounted for around 29% of the healthy cells but only around
 
 Cells were grouped into niches based on their neighbouring cell types. Around half (51%) of the GBM sample's cells were in two niches that were nearly missing in the healthy sample and matched with the tumour region from the GBM cancer gene score. Within the niches found in both samples, the share of excitatory neurons was about the same (e.g. 35% vs 33%), indicating that the lower share of neurons could mainly come from the tumour-associated tissue.
 
-<img src="figures/niches_healthy.png" width="450" alt="Niche map, healthy"> <img src="figures/niches_gbm.png" width="450" alt="Niche map, GBM">
+<img src="figures/niches_healthy.png" width="400" alt="Niche map, healthy"> <img src="figures/niches_gbm.png" width="400" alt="Niche map, GBM">
 
 *Figure 2: Niche map of the healthy and GBM sections, colored by niche. Niches 1 and 5 are tumour-associated*
 
